@@ -1,0 +1,24 @@
+# BMS Pro Dial
+
+BMS Pro Dial is an Android drag racing logbook and dial-in / ET predictor for bracket racers and families racing Jr. Dragsters, from Brownson Motorsports.
+
+## Pages
+- Home: https://brownsonmotorsports.github.io/bms-pro-dial/
+- Lite vs Pro: https://brownsonmotorsports.github.io/bms-pro-dial/features.html
+- FAQ: https://brownsonmotorsports.github.io/bms-pro-dial/faq.html
+- Privacy: https://brownsonmotorsports.github.io/bms-pro-dial/privacy.html
+- Bracket racing dial-in: https://brownsonmotorsports.github.io/bms-pro-dial/bracket-racing-dial-in.html
+- Predict ET from weather and density altitude: https://brownsonmotorsports.github.io/bms-pro-dial/et-predictor.html
+- Drag racing logbook: https://brownsonmotorsports.github.io/bms-pro-dial/drag-racing-logbook.html
+- Throttle stop calculator: https://brownsonmotorsports.github.io/bms-pro-dial/throttle-stop-calculator.html
+- Time slip log and timeslip scanner: https://brownsonmotorsports.github.io/bms-pro-dial/timeslip-scanner.html
+
+## Pricing
+Lite is free. Pro is $2.99/month through Google Play, with a 2-week free trial for first-time subscribers. Pro renews at $2.99/mo unless you cancel in Google Play.
+
+## Get the app
+https://play.google.com/store/apps/details?id=com.brownsonmotorsports.bmsprodial
+Android only, on Google Play in the US and Canada.
+
+## Contact
+brownson.motorsports@gmail.com

@@ -12,7 +12,7 @@ a:focus-visible,.play-btn:focus-visible{outline:3px solid var(--amber);outline-o
 .head-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px;padding-top:12px;padding-bottom:12px}
 .brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:1.2rem;letter-spacing:.02em}
 .brand-logo{display:block;height:26px;width:auto}
-.brand-name{font-style:italic}
+.brand-name{font-style:italic;white-space:nowrap}
 nav{display:flex;flex-wrap:wrap;gap:4px 16px}
 nav a{color:var(--muted);text-decoration:none;padding:4px 0;font-weight:600}
 nav a:hover{color:var(--text)}
@@ -23,7 +23,7 @@ h2{font-size:1.25rem;line-height:1.25;margin:1.4em 0 .4em}
 .kicker{color:var(--amber);text-transform:uppercase;font-weight:800;letter-spacing:.06em;font-size:.85rem;margin:0}
 .lead{font-size:1.12rem;color:var(--text)}
 .small{font-size:.9rem;color:var(--muted)}
-ul{padding-left:1.2em}
+ul,ol{padding-left:1.2em}
 li{margin:.25em 0}
 .hero{padding:8px 0 4px}
 .play-btn{display:inline-block;background:var(--btn);color:#fff;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:8px;font-size:1.05rem;border:2px solid #fff;letter-spacing:.01em}
