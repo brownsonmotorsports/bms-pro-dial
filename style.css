@@ -10,10 +10,10 @@ a:focus-visible,.play-btn:focus-visible{outline:3px solid var(--amber);outline-o
 .skip:focus{left:8px}
 .site-head{background:#0b0c0e;border-bottom:1px solid var(--line)}
 .head-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px;padding-top:12px;padding-bottom:12px}
-.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:1.2rem;letter-spacing:.02em}
+.brand{display:inline-flex;flex-direction:column;align-items:center;gap:3px;color:var(--text);text-decoration:none;font-weight:800;font-size:1rem;letter-spacing:.02em}
 .brand-logo{display:block;height:26px;width:auto}
-.brand-name{font-style:italic;white-space:nowrap}
-nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+.brand-name{font-style:italic;white-space:nowrap;color:var(--text);line-height:1.15}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px;flex:1 1 0;min-width:0;justify-content:flex-end}
 nav a{color:var(--muted);text-decoration:none;padding:4px 0;font-weight:600}
 nav a:hover{color:var(--text)}
 nav a[aria-current="page"]{color:var(--text);border-bottom:2px solid var(--amber)}
